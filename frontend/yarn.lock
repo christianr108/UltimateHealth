@@ -4350,10 +4350,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tamagui/animation-helpers@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@tamagui/animation-helpers@npm:2.6.3"
-  checksum: 10c0/7a40fc4aa5b19a333b8f220ffcd53b364ec8bfed789e469666ae92812ae37a3eb61240610a1f51a785a9c5d27aae795c4efd462e8b7ed186eea6b525da7dd92f
+"@tamagui/animation-helpers@npm:3.3.3":
+  version: 3.3.3
+  resolution: "@tamagui/animation-helpers@npm:3.3.3"
+  dependencies:
+    "@tamagui/style-grammar": "npm:3.3.3"
+  checksum: 10c0/bad6107b15ce2a10b837ee7463258c0af891a15b76fc4f8f94e446fdaf19e72c3e2caecde475483f0b569ffd12e2cfd2f68c7405b8b4a1473f72a4fee5a967fe
   languageName: node
   linkType: hard
 
@@ -4386,17 +4388,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tamagui/animations-react-native@npm:^2.6.0":
-  version: 2.6.3
-  resolution: "@tamagui/animations-react-native@npm:2.6.3"
+"@tamagui/animations-react-native@npm:^3.3.3":
+  version: 3.3.3
+  resolution: "@tamagui/animations-react-native@npm:3.3.3"
   dependencies:
-    "@tamagui/animation-helpers": "npm:2.6.3"
-    "@tamagui/constants": "npm:2.6.3"
-    "@tamagui/use-presence": "npm:2.6.3"
-    "@tamagui/web": "npm:2.6.3"
+    "@tamagui/animation-helpers": "npm:3.3.3"
+    "@tamagui/constants": "npm:3.3.3"
+    "@tamagui/use-presence": "npm:3.3.3"
+    "@tamagui/web": "npm:3.3.3"
   peerDependencies:
     react: ">=19"
-  checksum: 10c0/c830ec2019c99f242e0ff89664cdfbf23ffee623321db539a22701c451e73cd9a61f86bc52666c52083b3fdf647fc544dae3e4d9809a530a88254e4c0b12b2cd
+    react-native-web: "*"
+  checksum: 10c0/d3bcbbf4348fc2a84b3f35d43d0045e9f20e6d2009cf528375474b96642147ac89a925ee77a7afc24d1d74b58ac4f1c067234215ef3af473d3c47b6355b82006
   languageName: node
   linkType: hard
 
@@ -4571,12 +4574,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tamagui/constants@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@tamagui/constants@npm:2.6.3"
+"@tamagui/constants@npm:3.3.3":
+  version: 3.3.3
+  resolution: "@tamagui/constants@npm:3.3.3"
   peerDependencies:
     react: ">=19"
-  checksum: 10c0/32a59f99ad0a2debd5ef981a424d1948d1175fbf6d1d9ba046cfb18f41a16006281cdd67faf6962068aeb3949bfcfa5fe6db12efd7c8030e796eefaded028e13
+  checksum: 10c0/42d1bd9fcfaed1279309882ea7a13556c69ba8271fd8106696e0e70199d803293e21f82bfcd3d4398bdeb599cc220655c38ab0824968f9b92dfe9a7f8a2c6148
   languageName: node
   linkType: hard
 
@@ -5265,6 +5268,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tamagui/style-grammar@npm:3.3.3":
+  version: 3.3.3
+  resolution: "@tamagui/style-grammar@npm:3.3.3"
+  checksum: 10c0/c76b140d58fad4aa21d630104be1b65c001468d3ba9f7d78e2510144b1eb8adebe0d5deae9033dd09321d84f2f56d7990c230b5583bf89c09b1af327e7e7de91
+  languageName: node
+  linkType: hard
+
 "@tamagui/switch-headless@npm:1.144.4":
   version: 1.144.4
   resolution: "@tamagui/switch-headless@npm:1.144.4"
@@ -5567,14 +5577,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tamagui/use-presence@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@tamagui/use-presence@npm:2.6.3"
+"@tamagui/use-presence@npm:3.3.3":
+  version: 3.3.3
+  resolution: "@tamagui/use-presence@npm:3.3.3"
   dependencies:
-    "@tamagui/web": "npm:2.6.3"
+    "@tamagui/web": "npm:3.3.3"
   peerDependencies:
     react: ">=19"
-  checksum: 10c0/34a05ec71b54d057764a1f7674c6b78bcc8b15784c99fd373cb27829c46017a264031cd48c4179e1de3d5a0325f99c3f39848c8e61ac2c60662da02ca197c167
+  checksum: 10c0/ca44aecaec4f052f3ab17fb642c5af2bce9a88633c651ff7b627b6daa55d9ce7c09621b6dfc819c82cbee29b8f572e40840d24e127800e98a87a03c79ee4a0e4
   languageName: node
   linkType: hard
 
@@ -15449,7 +15459,7 @@ __metadata:
     "@reduxjs/toolkit": "npm:^2.9.2"
     "@sentry/react-native": "npm:^8.20.0"
     "@shopify/flash-list": "npm:2.0.2"
-    "@tamagui/animations-react-native": "npm:^2.6.0"
+    "@tamagui/animations-react-native": "npm:^3.3.3"
     "@tamagui/sheet": "npm:^1.135.6"
     "@tamagui/themes": "npm:^2.6.0"
     "@tanstack/react-query": "npm:^5.90.5"
